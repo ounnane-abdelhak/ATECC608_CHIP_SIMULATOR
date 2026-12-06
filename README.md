@@ -135,5 +135,4 @@ behavior, slot provisioning, locking, and cryptographic behavior against
 physical hardware before deployment.
 
 P-256 uses Kenneth MacKay's [micro-ecc](https://github.com/kmackay/micro-ecc),
-with the [BSD 2-Clause license](LICENSE.micro-ecc). SHA-256 uses
-[Brad Conte's public-domain implementation](https://github.com/B-Con/crypto-algorithms).
+with the [BSD 2-Clause license](LICENSE.micro-ecc).
